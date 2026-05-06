@@ -1,0 +1,10 @@
+polars>=1.0
+plotly>=5.20
+scikit-learn>=1.4
+sentence-transformers>=2.7
+wordcloud>=1.9
+lime>=0.2
+pillow>=10.0
+numpy>=1.26
+jupyter>=1.0
+ipykernel>=6.29
